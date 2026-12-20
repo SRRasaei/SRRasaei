@@ -1,86 +1,43 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/SRRasaei-Profile-blue?style=for-the-badge&logo=github" />
-</p>
+# Hi, I'm Seyed Reza Rasaei
 
-<p align="center">
+**Machine Learning Engineer · Embedded Systems Developer · Creative Technologist**
 
-  <img src="https://komarev.com/ghpvc/?username=SRRasaei&style=for-the-badge&color=blue" />
-  <img src="https://img.shields.io/badge/Python-3.10+-yellow?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/TensorFlow-ML-orange?style=for-the-badge&logo=tensorflow" />
-  <img src="https://img.shields.io/badge/STM32-Embedded-blue?style=for-the-badge&logo=stmicroelectronics" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+I build practical intelligent systems at the intersection of machine learning, embedded engineering, and software — from real-time control on microcontrollers to tools designed for everyday use.
 
-</p>
+## What I work on
 
+- Embedded machine learning and neural-network deployment on STM32
+- Power-electronics simulation and intelligent control
+- Python applications, computer vision, and bilingual user experiences
+- Reusable firmware and hardware drivers
 
-# 👋 Hi, I'm Seyed Reza Rasaei
+## Featured projects
 
-### 🚀 Machine Learning Engineer • Embedded Systems Developer • Creative Technologist  
-Blending **physics**, **neural networks**, and **embedded engineering** to build intelligent, real‑time control systems — from power electronics to nature‑inspired devices.
+### [Alo Komak](https://github.com/SRRasaei/Alo_Komak)
+A Django roadside-assistance and auto-service platform with an operator dashboard, customer portal, and Persian RTL interface.
 
----
+### [AI CCTV Automation Platform](https://github.com/SRRasaei/AI_CCTV_Automation_Platform)
+A bilingual Python application that uses CCTV video detection to automate smart lighting, with support for RTSP cameras and Raspberry Pi GPIO.
 
-## 🔧 What I Do
+### Cascaded boost converter control
+An end-to-end neural-control project for STM32G431RB:
+[ML pipeline](https://github.com/SRRasaei/cascaded-boost-ml) · [embedded controller](https://github.com/SRRasaei/cascaded-boost-ai-controller)
 
-- 🧠 **Neural Network Modeling**  
-  Lightweight, real‑time ML models optimized for microcontrollers (STM32, ESP32)
+### [ILI9488 STM32 Driver](https://github.com/SRRasaei/ILI9488-STM32-Driver)
+A modular C driver for 320×480 TFT displays using STM32 HAL and SPI.
 
-- ⚡ **Power Electronics Simulation & Control**  
-  Cascaded boost converters, real‑time duty‑cycle prediction, digital control loops
+## Technologies
 
-- 🔬 **Physics‑Based Dataset Generation**  
-  Simulation pipelines for steady‑state & transient behavior with realistic losses
+`Python` · `C` · `C++` · `Django` · `TensorFlow` · `STM32` · `FreeRTOS` · `OpenCV`
 
-- 🎨 **Creative Engineering**  
-  Combining technical design with artistic direction — functional art, product design, and nature‑inspired prototypes
+## Current focus
 
----
+Building embedded-friendly ML controllers, developing useful software for Persian-speaking users, and creating reliable hardware-software integrations.
 
-## 🛠 Tech Stack
+## Contact
 
-**Languages:**  
-`Python` • `C` • `C++` • `Embedded C` • `MATLAB`
-
-**ML & Data:**  
-`TensorFlow` • `TFLite` • `scikit‑learn` • `NumPy` • `Pandas`
-
-**Embedded:**  
-`STM32` • `CubeIDE` • `Keil` • `FreeRTOS` • `TFLite Micro`
-
-**Tools:**  
-`Git` • `VS Code` • `Jupyter` • `KiCad` • `SolidWorks`
+GitHub: [@SRRasaei](https://github.com/SRRasaei) · Email: [Reza.rasaiee@gmail.com](mailto:Reza.rasaiee@gmail.com)
 
 ---
 
-## 📌 Featured Projects
-
-### 🔋 Cascaded Boost Converter – ML‑Based Controller  
-Physics‑based dataset generator, neural model training, and STM32 deployment.  
-Real‑time duty‑cycle prediction using a lightweight NN.
-
-### 💧 Passive Water Extraction Device  
-Nature‑inspired engineering (Namib beetle, cactus, spider webs)  
-Combining functional design with artistic fabrication.
-
-### 🎨 Red Rose Gallery  
-Creative direction, product photography, and emotional brand storytelling.
-
----
-
-## 📈 Current Focus
-
-- Building **real‑time ML controllers** for power electronics  
-- Designing **nature‑inspired functional devices**  
-- Developing **embedded‑friendly neural architectures**  
-- Blending **art + engineering** into meaningful products
-
----
-
-## 📫 Contact
-
-- GitHub: **@SRRasaei**
-- Email: *Reza.rasaiee@Gmail.com*
-
----
-
-### ⭐ If you like my work, feel free to star my repositories!
+If you find my work useful, feel free to star a repository.
